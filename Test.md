@@ -2,6 +2,9 @@ The ratio of the momentum to the velocity is
 the relativistic mass, m.
 
 ![f1]
+$m=\frac{m_0}{\sqrt{1-{\frac{v^2}{c^{2^1_1}}}}}$
+$$m=\frac{m_0}{\sqrt{1-{\frac{v^2}{c^{2^1_1}}}}}$$
+\[m=\frac{m_0}{\sqrt{1-{\frac{v^2}{c^{2^1_1}}}}}\]
 
 And the relativistic mass and the relativistic
 kinetic energy are related by the formula:
