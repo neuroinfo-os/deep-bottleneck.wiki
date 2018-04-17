@@ -1,4 +1,0 @@
-* main 
-    * sub 1
-    * sub 2
-* other
